@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What's For Dinner - Your daily meal inspiration</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-left">
+            <div class="logo">
+                <img src="image/utensils-solid-full.png" alt="Logo" class="logo-icon">
+                <div class="logo-text">
+                    <h1>What's For Dinner</h1>
+                    <p>Your daily meal inspiration</p>
+                </div>
+            </div>
+        </div>
+        <div class="header-right">
+            <button class="icon-btn" aria-label="Bookmark">
+                <img src="image/bookmark-solid-full.png" alt="Bookmark">
+            </button>
+            <button class="icon-btn" id="refreshBtn" aria-label="Refresh">
+                <img src="image/clock-rotate-left-solid-full.png" alt="Refresh">
+            </button>
+            <button class="icon-btn" aria-label="Settings">
+                <img src="image/gear-solid-full.png" alt="Settings">
+            </button>
+            <button class="icon-btn profile-btn" aria-label="Profile">
+                <img src="image/avatar-4.jpeg" alt="Profile" class="profile-img">
+            </button>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <div class="recipe-card">
+            <div class="recipe-image-section">
+                <div class="recipe-image-container">
+                    <img src="https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80" alt="Creamy Spaghetti Carbonara" class="recipe-image" id="recipeImage">
+                    <div class="rating-overlay">
+                        <img src="image/star-solid-full.png" alt="Star" class="star-icon">
+                        <span>4.8 (234 reviews)</span>
+                    </div>
+                </div>
+                <div class="recipe-info-boxes">
+                    <div class="info-box">
+                        <img src="image/clock-rotate-left-solid-full.png" alt="Prep Time" class="info-icon">
+                        <div class="info-content">
+                            <span class="info-label">Prep Time</span>
+                            <span class="info-value" id="prepTime">15 min</span>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <img src="image/fire-burner-solid-full.png" alt="Cook Time" class="info-icon">
+                        <div class="info-content">
+                            <span class="info-label">Cook Time</span>
+                            <span class="info-value" id="cookTime">20 min</span>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <img src="image/users-solid-full.png" alt="Servings" class="info-icon">
+                        <div class="info-content">
+                            <span class="info-label">Servings</span>
+                            <span class="info-value" id="servings">4 people</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="recipe-details-section">
+                <div class="recipe-header">
+                    <div class="recipe-tags">
+                        <span class="tag tag-easy" id="difficultyTag">Easy</span>
+                        <span class="tag tag-cuisine" id="cuisineTag">Italian</span>
+                    </div>
+                    <div class="recipe-title-section">
+                        <h2 class="recipe-title" id="recipeTitle">Creamy Spaghetti Carbonara</h2>
+                        <div class="recipe-actions">
+                            <button class="action-btn" aria-label="Bookmark Recipe">
+                                <img src="image/bookmark-solid-full.png" alt="Bookmark">
+                            </button>
+                            <button class="action-btn" aria-label="Share Recipe">
+                                <img src="image/share-nodes-solid-full.png" alt="Share">
+                            </button>
+                        </div>
+                    </div>
+                    <p class="recipe-description" id="recipeDescription">A classic Italian pasta dish with eggs, cheese, and pancetta</p>
+                </div>
+
+                <div class="warning-banner" id="warningBanner" style="display: none;">
+                    <img src="image/clock-rotate-left-solid-full.png" alt="Warning">
+                    <div>
+                        <span>Extended Preparation Time</span>
+                        <p>This recipe requires more than 45 minutes to prepare. Plan accordingly!</p>
+                    </div>
+                </div>
+
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="ingredients">
+                        <img src="image/list-check-solid-full.png" alt="Ingredients">
+                        Ingredients
+                    </button>
+                    <button class="tab-btn" data-tab="instructions">
+                        <img src="image/book-open-solid-full.png" alt="Instructions">
+                        Instructions
+                    </button>
+                    <button class="tab-btn" data-tab="nutrition">
+                        <img src="image/chart-pie-solid-full.png" alt="Nutrition">
+                        Nutrition
+                    </button>
+                    <button class="tab-btn" data-tab="tips">
+                        <img src="image/lightbulb-solid-full.png" alt="Chef's Tips">
+                        Chef's Tips
+                    </button>
+                </div>
+
+                <div class="tab-content">
+                    <div class="tab-pane active" id="ingredients">
+                        <ul class="ingredients-list" id="ingredientsList">
+                        </ul>
+                    </div>
+
+                    <div class="tab-pane" id="instructions">
+                        <ol class="instructions-list" id="instructionsList">
+                        </ol>
+                    </div>
+
+                    <div class="tab-pane" id="nutrition">
+                        <div class="nutrition-grid" id="nutritionGrid">
+                        </div>
+                    </div>
+
+                    <div class="tab-pane" id="tips">
+                        <ul class="tips-list" id="tipsList">
+                        </ul>
+                    </div>
+                </div>
+
+                <button class="try-another-btn" id="tryAnotherBtn">
+                    <img src="image/clock-rotate-left-solid-full.png" alt="Refresh">
+                    Try Another Recipe
+                </button>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/style.js"></script>
+</body>
+</html>
+
